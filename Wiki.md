@@ -8,7 +8,7 @@ Please follow the Veeva SDK Getting started guide to get setup. It can be found 
 
 1. Clone or download the code sample from [here](https://github.com/veeva/vsdk-object-sample). This can be done using a git client such as Github Desktop or via the command line.
 
-2. 
+2. Open project in Intellij IDEA 
 
 ## Triggers
 
