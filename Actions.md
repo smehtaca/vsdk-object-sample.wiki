@@ -1,0 +1,1 @@
+The action found in this code sample is a user record action. The SDK documents provide in-depth information regarding [Actions](https://developer.veevavault.com/sdk/#actions) and [User Record Actions](https://developer.veevavault.com/sdk/#record-actions).
