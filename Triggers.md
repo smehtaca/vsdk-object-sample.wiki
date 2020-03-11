@@ -1,0 +1,1 @@
+There are 6 different triggers found in this code sample. More information regarding triggers can in the [SDK documents](https://developer.veevavault.com/sdk/#triggers). The triggers in this example are all record triggers. More information about Record Triggers can be found at the [Record Triggers SDK document](https://developer.veevavault.com/sdk/#record-triggers).
