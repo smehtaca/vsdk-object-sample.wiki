@@ -2,10 +2,6 @@
 
 This trigger's code is found in the `javasdk/src/main/java/com.veeva.vault.custom/triggers/ProductInitializeRequestContextValue.java` file. It is the first in the trigger order and is run before inserting and before updating a record. This trigger gets the Regions from all the Product records and adds them to the [Request Context](https://developer.veevavault.com/sdk/#request-context).
 
-## Relevant SDK Documents
-
-This trigger implements the `RecordTrigger` interface. More information about Record Triggers can be found at the [Record Trigger](https://developer.veevavault.com/sdk/#record-triggers) SDK document. A in-depth walk through of a sample record trigger can be found at the [Anatomy of a Record Trigger](https://developer.veevavault.com/sdk/#anatomy-of-a-record-trigger) SDK document.
-
 ## In-depth code walkthrough
 
 This trigger's main business logic starts from line #25 onwards.
