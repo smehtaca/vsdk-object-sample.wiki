@@ -1,0 +1,3 @@
+## Summary
+
+This trigger's code is found in the `javasdk/src/main/java/com.veeva.vault.custom/triggers/ProductFieldDefaults.java` file. It is the second in the trigger order and is run before inserting a record. This trigger changes the record's internal name to be lowercase and contain the `BIORAD:` prefix. Additionally, it defaults the expected date of the product to be 1 week ahead if it is null. Lastly, it sets the user creating the record to be the reviewer.
