@@ -1,9 +1,9 @@
-* Home
-* Triggers
-  * Triggers: Request Context Value Trigger
-  * Triggers: Product Field Defaults Trigger
-  * Triggers: Product Field Validations Trigger
-  * Triggers: Product Required Fields Trigger
-  * Triggers: Product Create Related Country Brand Trigger
-* Actions
-  * Actions: Change Owner Action
+* [Home](https://github.com/smehtaca/vsdk-object-sample/wiki)
+* [Triggers](https://github.com/smehtaca/vsdk-object-sample/wiki/Triggers)
+  * [Triggers: Request Context Value Trigger](https://github.com/smehtaca/vsdk-object-sample/wiki/Request-Context-Value-Trigger)
+  * [Triggers: Product Field Defaults Trigger](https://github.com/smehtaca/vsdk-object-sample/wiki/Product-Field-Defaults-Trigger)
+  * [Triggers: Product Field Validations Trigger](https://github.com/smehtaca/vsdk-object-sample/wiki/Product-Field-Validations-Trigger)
+  * [Triggers: Product Required Fields Trigger](https://github.com/smehtaca/vsdk-object-sample/wiki/Product-Required-Fields-Trigger)
+  * [Triggers: Product Create Related Country Brand Trigger](https://github.com/smehtaca/vsdk-object-sample/wiki/Product-Create-Related-Country-Brand-Trigger)
+* [Actions](https://github.com/smehtaca/vsdk-object-sample/wiki/Actions)
+  * [Actions: Change Owner Action](https://github.com/smehtaca/vsdk-object-sample/wiki/Change-Owner-Action)
