@@ -1,0 +1,7 @@
+## Summary
+
+This trigger's code is found in the `javasdk/src/main/java/com.veeva.vault.custom/triggers/ProductFieldValueValidations.java` file. It is the third in the trigger order and is run before inserting or updating a record. This trigger runs after the Product Field Defaults trigger and verifies that the Expected Date value is set to a default by that trigger. It first checks whether it is running in a request context or the local context. 
+
+If in the local context, it retrieves all the regions from the record trigger context and uses the [Service Locator](https://repo.veevavault.com/javadoc/vault-sdk-api/19.3.0/docs/api/com/veeva/vault/sdk/api/core/ServiceLocator.html) class to fetch all countries for all product regions in the record. Then it validates if the `regionId` of the new input record is not null and has countries associated with it. If it does not it throws an `OPERATION_NOT_ALLOWED: The vSDK Region does not have any associated vSDK Countries.` error. Additionally, it validates if the expected date of the record to be today or before today when the product is in a pending or null state. 
+
+If the trigger is running in the request context, it will use the vSDK Country records from the request context.
