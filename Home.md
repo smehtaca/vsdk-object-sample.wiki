@@ -2,7 +2,7 @@ This wiki is meant to accompany the object sample code and to offer a high level
 
 ## Prerequisites
 
-Please follow the Veeva SDK Getting started guide to get setup. It can be found [here](https://developer.veevavault.com/sdk/#getting-started). 
+Please **carefully** follow the Veeva SDK Getting started guide to get setup. It can be found [here](https://developer.veevavault.com/sdk/#getting-started). It is imperative that you install JDK 1.8 as higher JDK versions currently do not work.
 
 ## Getting Started
 
